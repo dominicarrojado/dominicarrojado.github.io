@@ -825,6 +825,39 @@ module.exports = {
         config,
         '/sg-alerts/topics/miles-credit-cards/standard-chartered-priority-visa-infinite/'
       ),
+      await config.transform(config, '/sg-alerts/topics/savings-accounts/'),
+      await config.transform(
+        config,
+        '/sg-alerts/topics/savings-accounts/boc-smartsaver/'
+      ),
+      await config.transform(
+        config,
+        '/sg-alerts/topics/savings-accounts/cimb-fastsaver/'
+      ),
+      await config.transform(
+        config,
+        '/sg-alerts/topics/savings-accounts/dbs-multiplier/'
+      ),
+      await config.transform(
+        config,
+        '/sg-alerts/topics/savings-accounts/maybank-saveup/'
+      ),
+      await config.transform(
+        config,
+        '/sg-alerts/topics/savings-accounts/ocbc-360/'
+      ),
+      await config.transform(
+        config,
+        '/sg-alerts/topics/savings-accounts/standard-chartered-bonussaver/'
+      ),
+      await config.transform(
+        config,
+        '/sg-alerts/topics/savings-accounts/uob-one/'
+      ),
+      await config.transform(
+        config,
+        '/sg-alerts/topics/savings-accounts/uob-stash/'
+      ),
 
       // ph alerts
       await config.transform(config, '/ph-alerts/'),
