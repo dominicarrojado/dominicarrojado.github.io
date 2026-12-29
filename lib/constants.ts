@@ -106,7 +106,7 @@ export const PROJECTS: Array<Project> = [
     links: [
       {
         title: 'View Web App',
-        url: 'https://pg-finance-digital-mortgage-application.pages.dev/#/home',
+        url: 'https://pg-finance-digital-mortgage-application.dominicarrojado.com/#/home',
       },
     ],
     imageUrl:
@@ -156,7 +156,7 @@ export const PROJECTS: Array<Project> = [
     links: [
       {
         title: 'View Web App',
-        url: 'https://razer-chroma-studio-web.pages.dev/',
+        url: 'https://razer-chroma-studio-web.dominicarrojado.com',
       },
     ],
     imageUrl: '/images/projects/razer-chroma-studio-web-app.png',
