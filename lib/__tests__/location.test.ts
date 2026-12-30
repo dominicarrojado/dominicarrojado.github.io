@@ -3,7 +3,11 @@ import {
   getFakeWord,
   setReadOnlyProperty,
 } from '../test-helpers';
-import { checkIsLocalhost, getSearchParams } from '../location';
+import {
+  checkIsExternalUrl,
+  checkIsLocalhost,
+  getSearchParams,
+} from '../location';
 
 describe('location utilities', () => {
   const locationOrig = window.location;
@@ -47,6 +51,24 @@ describe('location utilities', () => {
       const res = getSearchParams(key);
 
       expect(res).toBe(value);
+    });
+  });
+
+  describe('checkIsExternalUrl()', () => {
+    it.each([
+      '/sg-alerts/',
+      'https://dominicarrojado.com/',
+      'https://razer-id.dominicarrojado.com/',
+    ])('should return false for %s', (url) => {
+      expect(checkIsExternalUrl(url)).toBe(false);
+    });
+
+    it.each([
+      'https://www.razer.com/',
+      'https://evil-dominicarrojado.com/',
+      'https://dominicarrojado.com.evil.com/',
+    ])('should return true for %s', (url) => {
+      expect(checkIsExternalUrl(url)).toBe(true);
     });
   });
 });

@@ -35,6 +35,8 @@ jest.mock('@/lib/google-analytics', () => ({
 }));
 jest.useFakeTimers();
 
+const OWN_SUBDOMAIN_URL = 'https://razer-id.dominicarrojado.com/';
+
 describe('<ProjectItem />', () => {
   const renderComponent = (props: Props) => {
     // mock to prevent re-render
@@ -57,6 +59,10 @@ describe('<ProjectItem />', () => {
         {
           title: getFakeSentence(),
           url: getFakeDirectoryPath(), // for internal link check
+        },
+        {
+          title: getFakeSentence(),
+          url: OWN_SUBDOMAIN_URL,
         },
       ],
       imageUrl: getFakeImageUrl(),
@@ -117,7 +123,7 @@ describe('<ProjectItem />', () => {
         expect(linkEl).toHaveAttribute('href', link.url);
         expect(linkEl).toHaveAttribute('target', '_blank');
 
-        if (link.url.startsWith('/')) {
+        if (link.url.startsWith('/') || link.url === OWN_SUBDOMAIN_URL) {
           expect(linkEl).not.toHaveAttribute('rel');
         } else {
           expect(linkEl).toHaveAttribute('rel', 'noopener noreferrer nofollow');
@@ -171,7 +177,7 @@ describe('<ProjectItem />', () => {
         expect(linkEl).toHaveAttribute('href', link.url);
         expect(linkEl).toHaveAttribute('target', '_blank');
 
-        if (link.url.startsWith('/')) {
+        if (link.url.startsWith('/') || link.url === OWN_SUBDOMAIN_URL) {
           expect(linkEl).not.toHaveAttribute('rel');
         } else {
           expect(linkEl).toHaveAttribute('rel', 'noopener noreferrer nofollow');
