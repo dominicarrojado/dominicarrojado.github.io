@@ -156,7 +156,7 @@ export const PROJECTS: Array<Project> = [
     links: [
       {
         title: 'View Web App',
-        url: 'https://razer-chroma-studio-web.dominicarrojado.com',
+        url: 'https://razer-chroma-studio-web.dominicarrojado.com/',
       },
     ],
     imageUrl: '/images/projects/razer-chroma-studio-web-app.png',
@@ -205,7 +205,7 @@ export const PROJECTS: Array<Project> = [
     links: [
       {
         title: 'View Web App',
-        url: 'https://api.razer.com/',
+        url: 'https://razer-developer-portal.dominicarrojado.com/',
       },
     ],
     imageUrl: '/images/projects/razer-developer-portal-web-app.png',
@@ -221,7 +221,7 @@ export const PROJECTS: Array<Project> = [
     links: [
       {
         title: 'View Web App',
-        url: 'https://razerid.razer.com/',
+        url: 'https://razer-id.dominicarrojado.com/',
       },
     ],
     imageUrl: '/images/projects/razer-id-web-app.png',

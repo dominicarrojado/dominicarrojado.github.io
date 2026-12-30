@@ -2,13 +2,14 @@ import { useRef } from 'react';
 import cn from 'classnames';
 import { trackEvent } from '../lib/google-analytics';
 import TextArrowLink from './textArrowLink';
-import { GoogleAnalyticsEvent, ProjectLink, Route } from '../lib/types';
+import { checkIsExternalUrl } from '../lib/location';
+import { GoogleAnalyticsEvent, ProjectLink } from '../lib/types';
 
 export type Props = ProjectLink & { projectTitle: string };
 
 export default function ProjectItemLink({ title, url, projectTitle }: Props) {
   const isClickedRef = useRef(false);
-  const isExternal = !url.startsWith(Route.HOME);
+  const isExternal = checkIsExternalUrl(url);
   const onClick = () => {
     isClickedRef.current = true;
     trackEvent({
