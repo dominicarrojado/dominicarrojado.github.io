@@ -700,6 +700,10 @@ module.exports = {
         config,
         '/sg-alerts/topics/scoot-flights/sapporo/'
       ),
+      await config.transform(
+        config,
+        '/sg-alerts/topics/scoot-flights/koh-samui/'
+      ),
       await config.transform(config, '/sg-alerts/topics/jetstar-flights/'),
       await config.transform(config, '/sg-alerts/topics/coe-bidding-results/'),
       await config.transform(config, '/sg-alerts/topics/ktm-train-tickets/'),
