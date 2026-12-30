@@ -871,7 +871,6 @@ module.exports = {
       await config.transform(config, '/ph-alerts/categories/travel/'),
       await config.transform(config, '/ph-alerts/categories/exam-results/'),
       await config.transform(config, '/ph-alerts/topics/cebu-pacific-flights/'),
-      await config.transform(config, '/ph-alerts/topics/jetstar-flights/'),
 
       // blog examples
       await config.transform(config, '/mjml-sample-edm/'),
