@@ -209,6 +209,9 @@ describe('<PrivacyPolicySection />', () => {
       screen.queryByText(/This Policy also applies to projects that we host/)
     ).toBeInTheDocument();
     expect(
+      screen.queryByText(/We do not control those websites/)
+    ).toBeInTheDocument();
+    expect(
       screen.queryByText(/Projects that are not hosted in this Website/)
     ).not.toBeInTheDocument();
   });

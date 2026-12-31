@@ -116,12 +116,12 @@ export default function PrivacyPolicySection() {
           able to take advantage of some of the features of a project. Users who
           are uncertain about what information is mandatory are welcome to
           contact us. This Policy also applies to projects that we host
-          ourselves with the providers listed above. Projects that link to
-          websites hosted by other companies are not controlled by us, please be
-          aware that we are not responsible for the privacy practices of these
-          projects. We encourage you to be aware when you leave the Website and
-          Services and to read the privacy statements of each and every project
-          that may collect Personal Information.
+          ourselves with the providers listed above. Some projects link to
+          websites hosted by other companies. We do not control those websites
+          and are not responsible for their privacy practices. We encourage you
+          to be aware when you leave the Website and Services and to read the
+          privacy statements of each and every project that may collect Personal
+          Information.
         </p>
         <h2>Google Analytics</h2>
         <p>
