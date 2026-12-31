@@ -29,22 +29,20 @@ describe('<PrivacyPolicySection />', () => {
       screen.queryAllByText('Cloudflare Pages')[1];
     const cloudflareAnchorEl = screen.queryByText('Cloudflare');
     const cloudflarePolicyAnchorEl = screen.queryAllByText('here')[2];
-    const vercelAnchorEl = screen.queryAllByText('Vercel')[1];
-    const vercelPolicyAnchorEl = screen.queryAllByText('here')[3];
     const googleAnchorEls = screen.queryAllByText('Google');
     const googleAnalyticsAnchorEl =
       screen.queryAllByText('Google Analytics')[1];
-    const googleAnalyticsPolicyAnchorEl = screen.queryAllByText('here')[4];
+    const googleAnalyticsPolicyAnchorEl = screen.queryAllByText('here')[3];
     const googleAdsenseAnchorEl = screen.queryByText('Google AdSense Program');
-    const googleAdsensePolicyAnchorEl = screen.queryAllByText('here')[5];
+    const googleAdsensePolicyAnchorEl = screen.queryAllByText('here')[4];
     const googleTagManagerAnchorEl =
       screen.queryAllByText('Google Tag Manager')[1];
-    const googleTagManagerPolicyAnchorEl = screen.queryAllByText('here')[6];
+    const googleTagManagerPolicyAnchorEl = screen.queryAllByText('here')[5];
     const microsoftClarityAnchorEl = screen.queryByText('Clarity');
     const microsoftAnchorEl = screen.queryByText('Microsoft');
-    const microsoftClarityPolicyAnchorEl = screen.queryAllByText('here')[7];
-    const cookiesAnchorEl = screen.queryAllByText('here')[8];
-    const googleAdsenseCookieHowAnchorEl = screen.queryAllByText('here')[9];
+    const microsoftClarityPolicyAnchorEl = screen.queryAllByText('here')[6];
+    const cookiesAnchorEl = screen.queryAllByText('here')[7];
+    const googleAdsenseCookieHowAnchorEl = screen.queryAllByText('here')[8];
     const externalLinkEls = [
       githubPagesAnchorEl,
       githubAnchorEl,
@@ -55,8 +53,6 @@ describe('<PrivacyPolicySection />', () => {
       cloudflarePagesAnchorEl,
       cloudflareAnchorEl,
       cloudflarePolicyAnchorEl,
-      vercelAnchorEl,
-      vercelPolicyAnchorEl,
       ...googleAnchorEls,
       googleAnalyticsAnchorEl,
       googleAnalyticsPolicyAnchorEl,
@@ -132,13 +128,6 @@ describe('<PrivacyPolicySection />', () => {
     expect(cloudflarePolicyAnchorEl).toHaveAttribute(
       'href',
       'https://www.cloudflare.com/privacypolicy/'
-    );
-
-    expect(vercelAnchorEl).toHaveAttribute('href', 'https://vercel.com/');
-
-    expect(vercelPolicyAnchorEl).toHaveAttribute(
-      'href',
-      'https://vercel.com/legal/privacy-notice'
     );
 
     expect(googleAnchorEls.length).toBe(3);
