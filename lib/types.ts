@@ -89,8 +89,6 @@ export enum ExternalUrl {
   CLOUDFLARE = 'https://www.cloudflare.com/',
   CLOUDFLARE_PAGES = 'https://pages.cloudflare.com/',
   CLOUDFLARE_PRIVACY_POLICY = 'https://www.cloudflare.com/privacypolicy/',
-  VERCEL = 'https://vercel.com/',
-  VERCEL_PRIVACY_POLICY = 'https://vercel.com/legal/privacy-notice',
   GOOGLE = 'https://www.google.com/',
   GOOGLE_ANALYTICS = 'https://analytics.google.com/',
   GOOGLE_ANALYTICS_POLICY = 'https://support.google.com/analytics/answer/6004245',

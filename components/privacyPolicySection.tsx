@@ -86,21 +86,6 @@ export default function PrivacyPolicySection() {
           </AnchorLink>
           .
         </p>
-        <h2>Vercel</h2>
-        <p>
-          Some of our projects are hosted on{' '}
-          <AnchorLink href={ExternalUrl.VERCEL} isExternal>
-            Vercel
-          </AnchorLink>
-          , a web hosting service. Please note that Vercel may collect
-          information that your browser sends, including your IP address, to
-          deliver and secure these projects. You can read more about their
-          policy{' '}
-          <AnchorLink href={ExternalUrl.VERCEL_PRIVACY_POLICY} isExternal>
-            here
-          </AnchorLink>
-          .
-        </p>
         <h2>Featured Projects</h2>
         <p>
           <NextLink href={Route.PROJECTS}>
@@ -203,9 +188,8 @@ export default function PrivacyPolicySection() {
         <h2>Analytics on our projects</h2>
         <p>
           Some projects that we host also use the analytics services described
-          above. Some also use the web analytics services of their hosting
-          providers, Cloudflare and Vercel. We only use this information to help
-          us improve these projects.
+          above. Some also use Cloudflare's web analytics service. We only use
+          this information to help us improve these projects.
         </p>
         <h2>Use and processing of collected information</h2>
         <p>
