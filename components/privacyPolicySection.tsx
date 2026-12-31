@@ -68,26 +68,60 @@ export default function PrivacyPolicySection() {
           </AnchorLink>
           .
         </p>
+        <h2>Cloudflare Pages</h2>
+        <p>
+          Some of our projects are hosted on{' '}
+          <AnchorLink href={ExternalUrl.CLOUDFLARE_PAGES} isExternal>
+            Cloudflare Pages
+          </AnchorLink>
+          , a static site hosting service by{' '}
+          <AnchorLink href={ExternalUrl.CLOUDFLARE} isExternal>
+            Cloudflare
+          </AnchorLink>
+          . Please note that Cloudflare may collect information that your
+          browser sends, including your IP address, to deliver and secure these
+          projects. You can read more about their policy{' '}
+          <AnchorLink href={ExternalUrl.CLOUDFLARE_PRIVACY_POLICY} isExternal>
+            here
+          </AnchorLink>
+          .
+        </p>
+        <h2>Vercel</h2>
+        <p>
+          Some of our projects are hosted on{' '}
+          <AnchorLink href={ExternalUrl.VERCEL} isExternal>
+            Vercel
+          </AnchorLink>
+          , a web hosting service. Please note that Vercel may collect
+          information that your browser sends, including your IP address, to
+          deliver and secure these projects. You can read more about their
+          policy{' '}
+          <AnchorLink href={ExternalUrl.VERCEL_PRIVACY_POLICY} isExternal>
+            here
+          </AnchorLink>
+          .
+        </p>
         <h2>Featured Projects</h2>
         <p>
           <NextLink href={Route.PROJECTS}>
             <a>Projects</a>
           </NextLink>{' '}
-          hosted on this Website are solely for portfolio or demo purposes only.
-          If, however, you wish to use some of the features of a project, you
-          may be asked to provide certain Personal Information. We receive and
-          store any information you knowingly provide to us when you fill any
-          online forms on the Website. Some of the information we collect is
+          featured on this Website are solely for portfolio or demo purposes
+          only. If, however, you wish to use some of the features of a project,
+          you may be asked to provide certain Personal Information. We receive
+          and store any information you knowingly provide to us when you fill
+          any online forms on the Website. Some of the information we collect is
           directly from you via the Website and Services. You can choose not to
           provide us with your Personal Information, but then you may not be
           able to take advantage of some of the features of a project. Users who
           are uncertain about what information is mandatory are welcome to
-          contact us. Projects that are not hosted in this Website are not owned
-          or controlled by us, please be aware that we are not responsible for
-          the privacy practices of these projects. We encourage you to be aware
-          when you leave the Website and Services and to read the privacy
-          statements of each and every project that may collect Personal
-          Information.
+          contact us. This Policy also applies to projects that we host
+          ourselves with the providers listed above. Projects that link to
+          websites hosted by other companies are not controlled by us, please be
+          aware that we are not responsible for the privacy practices of these
+          projects. We encourage you to be aware when you leave the Website and
+          Services and to read the privacy statements of each and every project
+          that may collect Personal Information.
         </p>
         <h2>Google Analytics</h2>
         <p>
@@ -165,6 +199,13 @@ export default function PrivacyPolicySection() {
             here
           </AnchorLink>
           .
+        </p>
+        <h2>Analytics on our projects</h2>
+        <p>
+          Some projects that we host also use the analytics services described
+          above. Some also use the web analytics services of their hosting
+          providers, Cloudflare and Vercel. We only use this information to help
+          us improve these projects.
         </p>
         <h2>Use and processing of collected information</h2>
         <p>
@@ -479,7 +520,7 @@ export default function PrivacyPolicySection() {
             'xl:mt-24'
           )}
         >
-          This document was last updated on 24 July 2023
+          This document was last updated on 31 December 2026
         </div>
       </PageContent>
     </Section>
